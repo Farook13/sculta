@@ -1,0 +1,9 @@
+units("m")
+# Wooden supply crate with a glowing amber panel
+body = box(0.9, 0.6, 0.6, z0=0) | mat("crate_wood", color=(0.4,0.26,0.14), roughness=0.85)
+corner_fl = box(0.08, 0.08, 0.62, at=(-0.42, -0.27, 0.31)) | mat("dark_metal", color=(0.16,0.16,0.17), metallic=0.7, roughness=0.45)
+corner_fr = box(0.08, 0.08, 0.62, at=(0.42, -0.27, 0.31)) | mat("dark_metal", color=(0.16,0.16,0.17), metallic=0.7, roughness=0.45)
+corner_bl = box(0.08, 0.08, 0.62, at=(-0.42, 0.27, 0.31)) | mat("dark_metal", color=(0.16,0.16,0.17), metallic=0.7, roughness=0.45)
+corner_br = box(0.08, 0.08, 0.62, at=(0.42, 0.27, 0.31)) | mat("dark_metal", color=(0.16,0.16,0.17), metallic=0.7, roughness=0.45)
+glow_panel = box(0.6, 0.02, 0.24, at=(0, -0.31, 0.3)) | mat("glow_panel", color=(1.0,0.72,0.25), emissive=(1.0,0.7,0.2), emissive_strength=4, roughness=0.3)
+lid_seam = box(0.92, 0.62, 0.02, at=(0, 0, 0.6)) | mat("dark_metal", color=(0.16,0.16,0.17), metallic=0.7, roughness=0.45)

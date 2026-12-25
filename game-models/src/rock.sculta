@@ -1,0 +1,3 @@
+units("m")
+# Mossy boulder
+rock = icosphere(0.6, subdiv=2) | scale(1.3, 1.0, 0.8) | move(0, 0, 0.3) | mat("rock", color=(0.35,0.36,0.35), roughness=0.95)

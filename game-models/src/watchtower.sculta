@@ -1,0 +1,12 @@
+units("m")
+# Wooden guard watchtower on four legs with cabin and pyramid roof
+legs = cyl(0.09, 4.2, segs=8, at=[(-1.2,-1.2,2.1),(1.2,-1.2,2.1),(1.2,1.2,2.1),(-1.2,1.2,2.1)]) | mat("tower_wood", color=(0.32,0.21,0.12), roughness=0.9)
+platform = box(3.0, 3.0, 0.15, at=(0, 0, 4.2)) | mat("tower_wood", color=(0.36,0.24,0.14), roughness=0.9)
+rail_n = box(3.0, 0.06, 0.5, at=(0, 1.45, 4.5)) | mat("tower_wood", color=(0.36,0.24,0.14), roughness=0.9)
+rail_s = box(3.0, 0.06, 0.5, at=(0, -1.45, 4.5)) | mat("tower_wood", color=(0.36,0.24,0.14), roughness=0.9)
+rail_e = box(0.06, 3.0, 0.5, at=(1.45, 0, 4.5)) | mat("tower_wood", color=(0.36,0.24,0.14), roughness=0.9)
+rail_w = box(0.06, 3.0, 0.5, at=(-1.45, 0, 4.5)) | mat("tower_wood", color=(0.36,0.24,0.14), roughness=0.9)
+cabin = box(2.0, 2.0, 1.5, at=(0, 0, 5.0)) | cut(box(0.6, 0.2, 0.5, at=(0, -1.0, 5.2))) | cut(box(0.5, 0.2, 0.5, at=(1.0, 0, 5.3))) | mat("cabin_wood", color=(0.42,0.28,0.16), roughness=0.9)
+roof = cone(1.6, 0.0, 0.9, segs=4, z0=5.75) | rot(0, 0, 45) | mat("roof_tin", color=(0.2,0.2,0.2), metallic=0.4, roughness=0.6)
+ladder_l = box(0.07, 0.07, 4.2, at=(-0.35, -1.35, 2.1)) | mat("tower_wood", color=(0.32,0.21,0.12), roughness=0.9)
+ladder_r = box(0.07, 0.07, 4.2, at=(0.35, -1.35, 2.1)) | mat("tower_wood", color=(0.32,0.21,0.12), roughness=0.9)

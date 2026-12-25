@@ -1,0 +1,7 @@
+units("m")
+# Open-top burn barrel with an emissive flame
+barrel = cyl(0.3, 0.9, z0=0, segs=20) | cut(cyl(0.27, 0.3, z0=0.7, segs=20)) | mat("burn_barrel", color=(0.2,0.18,0.16), metallic=0.5, roughness=0.6)
+band_low = cyl(0.31, 0.06, z0=0.15, segs=20) | mat("dark_steel", color=(0.12,0.12,0.13), metallic=0.6, roughness=0.5)
+vent = box(0.3, 0.02, 0.2, at=(0, -0.3, 0.45)) | mat("vent_glow", color=(1.0,0.4,0.1), emissive=(1.0,0.35,0.1), emissive_strength=2, roughness=0.5)
+flame_outer = cone(0.26, 0.02, 0.7, segs=10, z0=0.85) | mat("flame", color=(1.0,0.45,0.1), emissive=(1.0,0.4,0.08), emissive_strength=3, alpha=0.85, roughness=0.4)
+flame_core = cone(0.14, 0.02, 0.5, segs=8, z0=0.85) | mat("flame_core", color=(1.0,0.85,0.4), emissive=(1.0,0.8,0.3), emissive_strength=5, roughness=0.4)
