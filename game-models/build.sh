@@ -17,4 +17,6 @@ for src in "$HERE"/src/*.sculta; do
     fail=1
   fi
 done
-exit $fail
+[ $fail -eq 0 ] || exit 1
+# Attach textures (Sculta has no image-texture binding, so this is a post-process step).
+node "$HERE/texture_glb.mjs" "$HERE/glb"

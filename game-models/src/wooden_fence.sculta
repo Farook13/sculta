@@ -1,7 +1,7 @@
 units("m")
 # Rustic two-rail wooden fence section, 3 m with posts
-post_l = box(0.12, 0.12, 1.3, at=(-1.5, 0, 0.65)) | mat("fence_wood", color=(0.36,0.24,0.14), roughness=0.9)
-post_c = box(0.12, 0.12, 1.3, at=(0, 0, 0.65)) | mat("fence_wood", color=(0.36,0.24,0.14), roughness=0.9)
-post_r = box(0.12, 0.12, 1.3, at=(1.5, 0, 0.65)) | mat("fence_wood", color=(0.36,0.24,0.14), roughness=0.9)
-rail_hi = box(3.0, 0.06, 0.1, at=(0, 0, 1.0)) | mat("fence_wood", color=(0.4,0.27,0.16), roughness=0.9)
-rail_lo = box(3.0, 0.06, 0.1, at=(0, 0, 0.45)) | mat("fence_wood", color=(0.4,0.27,0.16), roughness=0.9)
+post_l = box(0.12, 0.12, 1.3, at=(-1.5, 0, 0.65)) | unwrap() | mat("fence_wood", color=(0.36,0.24,0.14), roughness=0.9)
+post_c = box(0.12, 0.12, 1.3, at=(0, 0, 0.65)) | unwrap() | mat("fence_wood", color=(0.36,0.24,0.14), roughness=0.9)
+post_r = box(0.12, 0.12, 1.3, at=(1.5, 0, 0.65)) | unwrap() | mat("fence_wood", color=(0.36,0.24,0.14), roughness=0.9)
+rail_hi = box(3.0, 0.06, 0.1, at=(0, 0, 1.0)) | unwrap() | mat("fence_wood", color=(0.4,0.27,0.16), roughness=0.9)
+rail_lo = box(3.0, 0.06, 0.1, at=(0, 0, 0.45)) | unwrap() | mat("fence_wood", color=(0.4,0.27,0.16), roughness=0.9)

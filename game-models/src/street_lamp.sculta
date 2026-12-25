@@ -1,6 +1,6 @@
 units("m")
 # Steel street lamp with warm glowing bulb
-pole = cyl(0.05, 3.2, z0=0, segs=10) | mat("steel_pole", color=(0.18,0.18,0.2), metallic=0.6, roughness=0.5)
-arm = box(0.7, 0.05, 0.05, at=(0.35, 0, 3.2)) | mat("steel_pole", color=(0.18,0.18,0.2), metallic=0.6, roughness=0.5)
-shade = cone(0.18, 0.08, 0.14, segs=12, z0=3.05) | move(0.7, 0, 0) | mat("lamp_shade", color=(0.1,0.1,0.11), metallic=0.5, roughness=0.5)
-bulb = sphere(0.09, segs=12) | move(0.7, 0, 2.98) | mat("lamp_bulb", color=(1.0,0.85,0.5), emissive=(1.0,0.8,0.4), emissive_strength=5, roughness=0.3)
+pole = cyl(0.05, 3.2, z0=0, segs=10) | unwrap() | mat("steel_pole", color=(0.18,0.18,0.2), metallic=0.6, roughness=0.5)
+arm = box(0.7, 0.05, 0.05, at=(0.35, 0, 3.2)) | unwrap() | mat("steel_pole", color=(0.18,0.18,0.2), metallic=0.6, roughness=0.5)
+shade = cone(0.18, 0.08, 0.14, segs=12, z0=3.05) | move(0.7, 0, 0) | unwrap() | mat("lamp_shade", color=(0.1,0.1,0.11), metallic=0.5, roughness=0.5)
+bulb = sphere(0.09, segs=12) | move(0.7, 0, 2.98) | unwrap() | mat("lamp_bulb", color=(1.0,0.85,0.5), emissive=(1.0,0.8,0.4), emissive_strength=5, roughness=0.3)

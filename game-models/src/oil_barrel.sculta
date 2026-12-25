@@ -1,6 +1,6 @@
 units("m")
 # Rusty oil drum with steel bands and lid
-barrel = cyl(0.3, 0.9, z0=0, segs=20) | mat("rusty_barrel", color=(0.48,0.22,0.12), metallic=0.3, roughness=0.65)
-band_low = cyl(0.31, 0.06, z0=0.12, segs=20) | mat("dark_steel", color=(0.14,0.14,0.15), metallic=0.6, roughness=0.5)
-band_high = cyl(0.31, 0.06, z0=0.72, segs=20) | mat("dark_steel", color=(0.14,0.14,0.15), metallic=0.6, roughness=0.5)
-lid = cyl(0.27, 0.03, z0=0.9, segs=20) | mat("dark_steel", color=(0.2,0.18,0.16), metallic=0.5, roughness=0.6)
+barrel = cyl(0.3, 0.9, z0=0, segs=20) | unwrap() | mat("rusty_barrel", color=(0.48,0.22,0.12), metallic=0.3, roughness=0.65)
+band_low = cyl(0.31, 0.06, z0=0.12, segs=20) | unwrap() | mat("dark_steel", color=(0.14,0.14,0.15), metallic=0.6, roughness=0.5)
+band_high = cyl(0.31, 0.06, z0=0.72, segs=20) | unwrap() | mat("dark_steel", color=(0.14,0.14,0.15), metallic=0.6, roughness=0.5)
+lid = cyl(0.27, 0.03, z0=0.9, segs=20) | unwrap() | mat("dark_steel", color=(0.2,0.18,0.16), metallic=0.5, roughness=0.6)

@@ -1,6 +1,6 @@
 units("m")
 # Stylized pine tree with three stacked foliage tiers
-trunk = cyl(0.12, 1.0, z0=0, segs=8) | mat("bark", color=(0.3,0.2,0.12), roughness=0.9)
-foliage_low = cone(1.1, 0.0, 1.6, segs=12, z0=0.7) | mat("pine_leaves", color=(0.1,0.27,0.16), roughness=0.85)
-foliage_mid = cone(0.85, 0.0, 1.4, segs=12, z0=1.6) | mat("pine_leaves", color=(0.1,0.27,0.16), roughness=0.85)
-foliage_top = cone(0.55, 0.0, 1.1, segs=12, z0=2.4) | mat("pine_leaves", color=(0.1,0.27,0.16), roughness=0.85)
+trunk = cyl(0.12, 1.0, z0=0, segs=8) | unwrap() | mat("bark", color=(0.3,0.2,0.12), roughness=0.9)
+foliage_low = cone(1.1, 0.0, 1.6, segs=12, z0=0.7) | unwrap() | mat("pine_leaves", color=(0.1,0.27,0.16), roughness=0.85)
+foliage_mid = cone(0.85, 0.0, 1.4, segs=12, z0=1.6) | unwrap() | mat("pine_leaves", color=(0.1,0.27,0.16), roughness=0.85)
+foliage_top = cone(0.55, 0.0, 1.1, segs=12, z0=2.4) | unwrap() | mat("pine_leaves", color=(0.1,0.27,0.16), roughness=0.85)

@@ -1,6 +1,6 @@
 units("m")
 # Chain-link fence section, 6 m with posts and rails
-posts = cyl(0.04, 2.0, segs=8, at=[(-3,0,1.0),(-1.5,0,1.0),(0,0,1.0),(1.5,0,1.0),(3,0,1.0)]) | mat("fence_metal", color=(0.3,0.31,0.32), metallic=0.7, roughness=0.4)
-top_rail = box(6.0, 0.04, 0.04, at=(0, 0, 1.9)) | mat("fence_metal", color=(0.3,0.31,0.32), metallic=0.7, roughness=0.4)
-bottom_rail = box(6.0, 0.04, 0.04, at=(0, 0, 0.05)) | mat("fence_metal", color=(0.3,0.31,0.32), metallic=0.7, roughness=0.4)
-mesh = box(6.0, 0.01, 1.8, at=(0, 0, 0.95)) | mat("chain_mesh", color=(0.35,0.37,0.38), metallic=0.7, roughness=0.4, alpha=0.35)
+posts = cyl(0.04, 2.0, segs=8, at=[(-3,0,1.0),(-1.5,0,1.0),(0,0,1.0),(1.5,0,1.0),(3,0,1.0)]) | unwrap() | mat("fence_metal", color=(0.3,0.31,0.32), metallic=0.7, roughness=0.4)
+top_rail = box(6.0, 0.04, 0.04, at=(0, 0, 1.9)) | unwrap() | mat("fence_metal", color=(0.3,0.31,0.32), metallic=0.7, roughness=0.4)
+bottom_rail = box(6.0, 0.04, 0.04, at=(0, 0, 0.05)) | unwrap() | mat("fence_metal", color=(0.3,0.31,0.32), metallic=0.7, roughness=0.4)
+mesh = box(6.0, 0.01, 1.8, at=(0, 0, 0.95)) | unwrap() | mat("chain_mesh", color=(0.35,0.37,0.38), metallic=0.7, roughness=0.4, alpha=0.35)
